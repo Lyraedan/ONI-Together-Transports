@@ -24,7 +24,7 @@ Epic Online Services P2P. Players log in with an Epic account, then join with a 
 lobby code or through the public lobby browser. Works across Steam and Epic copies of the
 game and needs no port forwarding.
 
-- Steam Workshop: TBD
+- Steam Workshop: [Here](https://steamcommunity.com/sharedfiles/filedetails/?id=3847673454)
 - Release page: [Here](https://github.com/Lyraedan/ONI-Together-Transports/releases)
 
 ### Riptide
@@ -33,7 +33,7 @@ Riptide over UDP for LAN and direct IP play, and the replacement for the old bui
 Riptide transport (removed from the main mod). Defaults to UDP `8080`, with TCP `8081`
 used for save transfer.
 
-- Steam Workshop: TBD
+- Steam Workshop: [Here](https://steamcommunity.com/sharedfiles/filedetails/?id=3847674356)
 - Release page: [Here](https://github.com/Lyraedan/ONI-Together-Transports/releases)
 
 ### TCP
@@ -42,7 +42,7 @@ Plain TCP sockets, the simplest transport to reason about and debug. Defaults to
 `7777`, with save transfer on `7778`. Everything is reliable and ordered, so a bad link
 can stall behind head-of-line blocking.
 
-- Steam Workshop: TBD
+- Steam Workshop: N/A
 - Release page: [Here](https://github.com/Lyraedan/ONI-Together-Transports/releases)
 
 ## Installing a transport
