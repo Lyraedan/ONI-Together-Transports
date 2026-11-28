@@ -25,7 +25,7 @@ lobby code or through the public lobby browser. Works across Steam and Epic copi
 game and needs no port forwarding.
 
 - Steam Workshop: TBD
-- Release page: TBD
+- Release page: [Here](https://github.com/Lyraedan/ONI-Together-Transports/releases)
 
 ### Riptide
 
@@ -34,7 +34,7 @@ Riptide transport (removed from the main mod). Defaults to UDP `8080`, with TCP 
 used for save transfer.
 
 - Steam Workshop: TBD
-- Release page: TBD
+- Release page: [Here](https://github.com/Lyraedan/ONI-Together-Transports/releases)
 
 ### TCP
 
@@ -43,7 +43,7 @@ Plain TCP sockets, the simplest transport to reason about and debug. Defaults to
 can stall behind head-of-line blocking.
 
 - Steam Workshop: TBD
-- Release page: TBD
+- Release page: [Here](https://github.com/Lyraedan/ONI-Together-Transports/releases)
 
 ## Installing a transport
 
